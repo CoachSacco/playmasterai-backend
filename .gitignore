@@ -1,0 +1,27 @@
+# Ignore Python cache and logs
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Ignore virtual environments
+venv/
+env/
+.yolovenv/
+*.env
+
+# Ignore config files
+.env
+*.sqlite3
+*.db
+
+# Ignore AI results and temp files (optional)
+*.csv
+*.json
+outputs/
+deepsort_outputs/
+ocr_cleaned.json
+ocr_results.json
+final_analysis_input.json
+frames/
+yolo_outputs*/
