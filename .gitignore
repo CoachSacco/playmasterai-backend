@@ -1,0 +1,45 @@
+# Python cache and logs
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+
+# Virtual environments
+venv/
+env/
+.yolovenv/
+yolovenv/
+
+# Config and environment files
+.env
+*.env
+*.sqlite3
+*.db
+
+# AI output and temp files
+*.csv
+*.json
+ocr_cleaned.json
+ocr_results.json
+final_analysis_input.json
+cloudinary_filenames.txt
+outputs/
+frames/
+runs/
+deepsort_outputs/
+yolo_outputs*/
+
+# Model weights
+*.pt
+
+# Node.js files
+node_modules/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Git submodules and embedded repos
+deep_sort_pytorch/
+
